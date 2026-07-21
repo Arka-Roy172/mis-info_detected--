@@ -1,0 +1,118 @@
+{
+  "timestamp": "2025-08-25 12:39:23",
+  "training_summary": {
+    "total_models_trained": 5,
+    "best_model_score": 1.0,
+    "best_model_name": "random_forest"
+  },
+  "model_performance": {
+    "random_forest": {
+      "training": {
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "training_time": 1.2174224853515625
+      },
+      "testing": {
+        "accuracy": "N/A (no test data)",
+        "f1": "N/A (no test data)"
+      }
+    },
+    "gradient_boosting": {
+      "training": {
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "training_time": 33.93812298774719
+      },
+      "testing": {
+        "accuracy": "N/A (no test data)",
+        "f1": "N/A (no test data)"
+      }
+    },
+    "svm": {
+      "training": {
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "training_time": 88.31839346885681
+      },
+      "testing": {
+        "accuracy": "N/A (no test data)",
+        "f1": "N/A (no test data)"
+      }
+    },
+    "naive_bayes": {
+      "training": {
+        "accuracy": 0.9980301274623407,
+        "f1": 0.9980305277674311,
+        "training_time": 0.011138439178466797
+      },
+      "testing": {
+        "accuracy": "N/A (no test data)",
+        "f1": "N/A (no test data)"
+      }
+    },
+    "mlp": {
+      "training": {
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "training_time": 9.277318477630615
+      },
+      "testing": {
+        "accuracy": "N/A (no test data)",
+        "f1": "N/A (no test data)"
+      }
+    }
+  },
+  "training_history": {
+    "random_forest": {
+      "model": "RandomForestClassifier(max_depth=20, min_samples_leaf=2, min_samples_split=5,\n                       n_estimators=200, n_jobs=-1, random_state=42)",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "training_time": 1.2174224853515625,
+      "predictions": "[1 0 1 ... 1 0 1]",
+      "probabilities": "[[2.66971497e-03 9.97330285e-01]\n [9.99729028e-01 2.70972318e-04]\n [1.44858299e-03 9.98551417e-01]\n ...\n [3.34933918e-02 9.66506608e-01]\n [9.46784003e-01 5.32159967e-02]\n [3.34933918e-02 9.66506608e-01]]"
+    },
+    "gradient_boosting": {
+      "model": "GradientBoostingClassifier(max_depth=8, n_estimators=200, random_state=42)",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "training_time": 33.93812298774719,
+      "predictions": "[1 0 1 ... 1 0 1]",
+      "probabilities": "[[1.40425656e-08 9.99999986e-01]\n [9.99999990e-01 9.89031481e-09]\n [1.40425656e-08 9.99999986e-01]\n ...\n [2.43223365e-08 9.99999976e-01]\n [9.99999990e-01 9.89031481e-09]\n [2.43223365e-08 9.99999976e-01]]"
+    },
+    "svm": {
+      "model": "SVC(probability=True, random_state=42)",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "training_time": 88.31839346885681,
+      "predictions": "[1 0 1 ... 1 0 1]",
+      "probabilities": "[[2.34949321e-08 9.99999977e-01]\n [9.99872454e-01 1.27546305e-04]\n [6.49989315e-08 9.99999935e-01]\n ...\n [6.52508818e-08 9.99999935e-01]\n [9.99872529e-01 1.27471073e-04]\n [6.53238092e-08 9.99999935e-01]]"
+    },
+    "naive_bayes": {
+      "model": "MultinomialNB()",
+      "accuracy": 0.9980301274623407,
+      "precision": 0.998038751678962,
+      "recall": 0.9980301274623407,
+      "f1": 0.9980305277674311,
+      "training_time": 0.011138439178466797,
+      "predictions": "[1 0 1 ... 1 0 1]",
+      "probabilities": "[[2.75105717e-06 9.99997249e-01]\n [9.99735938e-01 2.64061570e-04]\n [4.51289741e-06 9.99995487e-01]\n ...\n [1.07391636e-03 9.98926084e-01]\n [9.89486855e-01 1.05131449e-02]\n [1.07391636e-03 9.98926084e-01]]"
+    },
+    "mlp": {
+      "model": "MLPClassifier(alpha=0.001, hidden_layer_sizes=(100, 50),\n              learning_rate='adaptive', max_iter=500, random_state=42)",
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "training_time": 9.277318477630615,
+      "predictions": "[1 0 1 ... 1 0 1]",
+      "probabilities": "[[4.61010207e-05 9.99953899e-01]\n [9.99963854e-01 3.61464907e-05]\n [6.89505771e-05 9.99931049e-01]\n ...\n [4.03067117e-04 9.99596933e-01]\n [9.99740029e-01 2.59970861e-04]\n [4.20774034e-04 9.99579226e-01]]"
+    }
+  },
+  "evaluation_results": {}
+}
