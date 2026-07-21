@@ -1,0 +1,14 @@
+# Copy this file to .env and fill in your actual API keys
+# All services below offer free tiers
+
+# Hugging Face (Free tier available)
+HUGGINGFACE_API_KEY=your_huggingface_token_here
+
+# OpenAI (Free tier available - 3 months)
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Google Colab (Free tier available)
+GOOGLE_COLAB_TOKEN=your_google_colab_token_here
+
+# Note: You can leave these empty if you don't plan to use these services
+# The system will work with open-source alternatives 
